@@ -20,12 +20,12 @@ A responsive React and Vite portfolio. Content for services and portfolio previe
 
 ## Deploy to GitHub Pages
 
-This repository is configured for `https://gowrisankararao.github.io/sireesha/`. A GitHub Actions workflow builds and deploys `dist/` whenever changes are pushed to `main`.
+This repository is configured for `https://gowrisankararao.github.io/sireesha2001/`. A GitHub Actions workflow builds and deploys `dist/` whenever changes are pushed to `main`.
 
 1. Push the project to the `main` branch on GitHub.
 2. Open the repository's **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 4. Open the **Actions** tab and wait for **Deploy to GitHub Pages** to complete.
-5. Visit `https://gowrisankararao.github.io/sireesha/`.
+5. Visit `https://gowrisankararao.github.io/sireesha2001/`.
 
 The first deployment can take a few minutes. The contact form opens a prefilled email draft and does not submit to a backend.
