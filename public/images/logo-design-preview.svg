@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#E8E2D6"/>
+  <path d="M92 93h1016v714H92z" stroke="#C9B998" stroke-width="2"/>
+  <path d="M116 117h968v666h-968z" stroke="#D3C9B5" stroke-width="1"/>
+  <circle cx="600" cy="391" r="151" stroke="#A88E5D" stroke-width="2"/>
+  <circle cx="600" cy="391" r="132" stroke="#C6B48F" stroke-width="1"/>
+  <path d="M600 275 693 470H507l93-195Z" stroke="#34352D" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M548 433h104M570 390h60" stroke="#A88E5D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M600 306v24" stroke="#A88E5D" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="607" fill="#34352D" font-family="Georgia,serif" font-size="54" letter-spacing="12" text-anchor="middle">FORM &amp; FIELD</text>
+  <path d="M449 640h302" stroke="#A88E5D" stroke-width="2"/>
+  <text x="600" y="680" fill="#726D61" font-family="Arial,sans-serif" font-size="15" letter-spacing="8" text-anchor="middle">IDENTITY STUDY · 01</text>
+  <text x="600" y="746" fill="#817A6D" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">A LOGO CONCEPT PREVIEW</text>
+</svg>
