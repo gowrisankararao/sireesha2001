@@ -63,7 +63,11 @@ const reasons = [
 ];
 
 const socialLinks = [
-  { label: "Instagram", Icon: Instagram },
+  {
+    label: "Instagram",
+    Icon: Instagram,
+    href: "https://www.instagram.com/digital_earn_with_siri?jplx=aWgyNmJhZjdwZ3R6",
+  },
   { label: "YouTube", Icon: Youtube },
   { label: "Facebook", Icon: Facebook },
 ];
@@ -197,8 +201,17 @@ function App() {
             <a className="hero-text-link" href="#about">A little more about me <ArrowDown size={14} /></a>
             <div className="hero-social">
               <span>Find me on</span>
-              {socialLinks.map(({ label, Icon }) => (
-                <a key={label} href="#contact" aria-label={`${label} — social profile coming soon`} title={`${label} profile coming soon`}><Icon size={16} /></a>
+              {socialLinks.map(({ label, Icon, href }) => (
+                <a
+                  key={label}
+                  href={href || "#contact"}
+                  aria-label={href ? `Visit Instagram profile` : `${label} — social profile coming soon`}
+                  title={href ? `Visit ${label}` : `${label} profile coming soon`}
+                  target={href ? "_blank" : undefined}
+                  rel={href ? "noreferrer" : undefined}
+                >
+                  <Icon size={16} />
+                </a>
               ))}
             </div>
           </div>
@@ -385,8 +398,17 @@ function App() {
                 <a className="contact-detail" href="tel:+918096578794"><span className="contact-icon"><MessageCircle size={18} /></span><span><small>CALL / WHATSAPP</small>+91 80965 78794</span><ArrowUpRightIcon /></a>
                 <div className="contact-socials">
                   <span>INDIA · OPEN TO CREATIVE ENQUIRIES</span>
-                  {socialLinks.map(({ label, Icon }) => (
-                    <a key={label} href="#contact" aria-label={`${label} profile coming soon`} title={`${label} profile coming soon`}><Icon size={17} /></a>
+                  {socialLinks.map(({ label, Icon, href }) => (
+                    <a
+                      key={label}
+                      href={href || "#contact"}
+                      aria-label={href ? `Visit Instagram profile` : `${label} profile coming soon`}
+                      title={href ? `Visit ${label}` : `${label} profile coming soon`}
+                      target={href ? "_blank" : undefined}
+                      rel={href ? "noreferrer" : undefined}
+                    >
+                      <Icon size={17} />
+                    </a>
                   ))}
                 </div>
                 <a className="button whatsapp-button" href={whatsappUrl} target="_blank" rel="noreferrer">
